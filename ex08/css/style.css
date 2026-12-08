@@ -1,0 +1,18 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #fff; }
+.tieu-de { margin: 0; padding: 18px 24px 10px; border-bottom: 1px solid #1668c1; }
+.tieu-de h1 { margin: 0; color: #1668c1; }
+.bo-cuc { display: grid; grid-template-columns: 210px 1fr; min-height: 100vh; }
+nav { padding: 22px 20px; background: #fff; }
+nav h2 { margin: 0 0 12px; color: #777; font-size: 13px; text-transform: uppercase; }
+nav a { display: block; margin: 7px 0; color: #1668c1; text-decoration: none; }
+main { padding: 24px 18px 40px 30px; }
+section { scroll-margin-top: 12px; }
+section > h2 { margin: 18px 0 10px; padding: 8px 12px; background: #1668c1; color: #fff; }
+section:first-child > h2 { margin-top: 0; }
+article { display: grid; grid-template-columns: 1fr 140px; gap: 16px; min-height: 105px; align-items: center; }
+article h3 { margin: 0 0 6px; color: #1668c1; }
+article p { margin: 0; font-size: 14px; }
+article img { width: 140px; height: 100px; object-fit: cover; }
+.ve-dau { display: inline-block; margin: 8px 0 16px; color: #1668c1; }
+@media (max-width: 700px) { .bo-cuc { grid-template-columns: 1fr; } nav { border-bottom: 1px solid #ddd; } article { grid-template-columns: 1fr 140px; } }

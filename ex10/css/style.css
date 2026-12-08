@@ -1,0 +1,18 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f3f6f8; font-family: Arial, Helvetica, sans-serif; }
+.the-form { width: 660px; max-width: calc(100% - 32px); overflow: hidden; border-radius: 12px; background: #fff; box-shadow: 0 12px 30px rgba(15, 118, 110, 0.12); }
+header { padding: 20px 26px; background: #0f766e; color: #fff; }
+header h1 { margin: 0 0 6px; font-size: 24px; }
+header p { margin: 0; }
+form { padding: 24px 26px; }
+.dong-2-cot { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.truong { display: flex; flex-direction: column; }
+.truong label { margin-bottom: 6px; font-weight: bold; }
+input, select, textarea { box-sizing: border-box; width: 100%; padding: 9px 10px; border: 1px solid #cbd5e1; border-radius: 4px; font: inherit; }
+textarea { resize: vertical; }
+.dong-y { display: block; margin: 16px 0; }
+.dong-y input { width: auto; margin-right: 6px; }
+.nut { display: flex; gap: 10px; }
+button { padding: 10px 16px; border: 0; border-radius: 4px; cursor: pointer; font-weight: bold; }
+.gui { background: #0f766e; color: #fff; }
+.lam-lai { background: #e2e8f0; }
+@media (max-width: 600px) { .dong-2-cot { grid-template-columns: 1fr; } }
