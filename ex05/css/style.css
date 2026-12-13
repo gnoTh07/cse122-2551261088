@@ -6,6 +6,7 @@ body {
 
 main {
     max-width: 900px;
+    margin: 0 auto;
 }
 
 h1 {
@@ -56,6 +57,10 @@ ul {
     color: #0000EE;
     text-align: center;
     text-decoration: underline;
+}
+
+.ban-quyen p {
+    margin: 0;
 }
 
 @media (max-width: 600px) {
