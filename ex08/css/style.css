@@ -15,4 +15,6 @@ article h3 { margin: 0 0 6px; color: #1668c1; }
 article p { margin: 0; font-size: 14px; }
 article img { width: 140px; height: 100px; object-fit: cover; }
 .ve-dau { display: inline-block; margin: 8px 0 16px; color: #1668c1; }
+.site-footer { padding: 14px 20px; border-top: 1px solid #ddd; text-align: center; font-size: 13px; color: #777; }
+.site-footer p { margin: 0; }
 @media (max-width: 700px) { .bo-cuc { grid-template-columns: 1fr; } nav { border-bottom: 1px solid #ddd; } article { grid-template-columns: 1fr 140px; } }
