@@ -4,6 +4,7 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 
 ## Thông tin tác giả
 
+- **Họ và tên:** Lê Văn Thông
 - **GitHub:** [gnoTh07](https://github.com/gnoTh07)
 - **MSSV:** `2551261088`
 - **Học phần:** CSE122
