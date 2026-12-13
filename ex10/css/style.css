@@ -1,21 +1,22 @@
-body { margin: 0; min-height: 100vh; padding: 24px 0; box-sizing: border-box; display: grid; place-items: center; align-content: center; gap: 16px; background: #f3f6f8; font-family: Arial, Helvetica, sans-serif; }
+:root { --color-primary: #0f766e; --color-border: #cbd5e1; --color-secondary-btn: #e2e8f0; --color-bg: #f3f6f8; --color-surface: #ffffff; --color-muted: #666666; --shadow-card: rgba(15, 118, 110, 0.12); }
+body { margin: 0; min-height: 100vh; padding: 24px 0; box-sizing: border-box; display: grid; place-items: center; align-content: center; gap: 16px; background: var(--color-bg); font-family: Arial, Helvetica, sans-serif; }
 main { width: 660px; max-width: calc(100% - 32px); }
-.the-form { width: 100%; overflow: hidden; border-radius: 12px; background: #fff; box-shadow: 0 12px 30px rgba(15, 118, 110, 0.12); }
-.the-form > header { padding: 20px 26px; background: #0f766e; color: #fff; }
+.the-form { width: 100%; overflow: hidden; border-radius: 12px; background: var(--color-surface); box-shadow: 0 12px 30px var(--shadow-card); }
+.the-form > header { padding: 20px 26px; background: var(--color-primary); color: var(--color-surface); }
 .the-form > header h1 { margin: 0 0 6px; font-size: 24px; }
 .the-form > header p { margin: 0; }
 form { padding: 24px 26px; }
 .dong-2-cot { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
 .truong { display: flex; flex-direction: column; }
 .truong label { margin-bottom: 6px; font-weight: bold; }
-input, select, textarea { box-sizing: border-box; width: 100%; padding: 9px 10px; border: 1px solid #cbd5e1; border-radius: 4px; font: inherit; }
+input, select, textarea { box-sizing: border-box; width: 100%; padding: 9px 10px; border: 1px solid var(--color-border); border-radius: 4px; font: inherit; }
 textarea { resize: vertical; }
 .dong-y { display: block; margin: 16px 0; }
 .dong-y input { width: auto; margin-right: 6px; }
 .nut { display: flex; gap: 10px; }
 button { padding: 10px 16px; border: 0; border-radius: 4px; cursor: pointer; font-weight: bold; }
-.gui { background: #0f766e; color: #fff; }
-.lam-lai { background: #e2e8f0; }
-.site-footer { text-align: center; font-size: 13px; color: #666666; }
+.gui { background: var(--color-primary); color: var(--color-surface); }
+.lam-lai { background: var(--color-secondary-btn); }
+.site-footer { text-align: center; font-size: 13px; color: var(--color-muted); }
 .site-footer p { margin: 0; }
 @media (max-width: 600px) { .dong-2-cot { grid-template-columns: 1fr; } }
