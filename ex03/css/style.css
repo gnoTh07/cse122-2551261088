@@ -47,6 +47,7 @@ main {
     float: right;
     width: 320px;
     max-width: 45%;
+    height: auto;
     margin: 4px 0 12px 20px;
     border-radius: 6px;
 }
