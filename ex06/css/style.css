@@ -1,7 +1,17 @@
+:root {
+    --color-bg: #FAF3E0;
+    --color-primary: #E65100;
+    --color-surface: #FFFFFF;
+    --color-row-alt: #FDF8EF;
+    --color-border: #E0D6C2;
+    --color-muted: #666666;
+    --shadow-table: rgba(0, 0, 0, 0.08);
+}
+
 body {
     margin: 0;
     padding: 24px;
-    background-color: #FAF3E0;
+    background-color: var(--color-bg);
     font-family: "Times New Roman", serif;
 }
 
@@ -12,7 +22,7 @@ main {
 
 h1 {
     margin: 0 0 24px;
-    color: #E65100;
+    color: var(--color-primary);
     font-size: 26px;
     text-align: center;
 }
@@ -34,14 +44,14 @@ h1 {
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: #FFFFFF;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    background-color: var(--color-surface);
+    box-shadow: 0 8px 20px var(--shadow-table);
 }
 
 thead th {
     padding: 9px 12px;
-    background-color: #E65100;
-    color: #FFFFFF;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
     text-align: left;
     font-weight: bold;
 }
@@ -53,15 +63,15 @@ thead th:first-child {
 
 tbody td {
     padding: 9px 12px;
-    border-bottom: 1px solid #E0D6C2;
+    border-bottom: 1px solid var(--color-border);
 }
 
 tbody tr:nth-child(odd) {
-    background-color: #FFFFFF;
+    background-color: var(--color-surface);
 }
 
 tbody tr:nth-child(even) {
-    background-color: #FDF8EF;
+    background-color: var(--color-row-alt);
 }
 
 tbody td:first-child {
@@ -73,7 +83,7 @@ tbody td:first-child {
     margin: 16px auto 0;
     text-align: center;
     font-size: 13px;
-    color: #666666;
+    color: var(--color-muted);
 }
 
 .site-footer p {
