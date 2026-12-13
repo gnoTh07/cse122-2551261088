@@ -1,3 +1,10 @@
+:root {
+    --color-primary: #C2185B;
+    --color-badge-bg: #FFC0CB;
+    --color-text: #000000;
+    --color-link: #0000EE;
+}
+
 body {
     margin: 0;
     padding: 20px;
@@ -11,7 +18,7 @@ main {
 
 h1 {
     margin: 0 0 22px;
-    color: #C2185B;
+    color: var(--color-primary);
     font-size: 26px;
     text-align: center;
 }
@@ -32,8 +39,8 @@ h1 {
     display: inline-block;
     margin: 0 0 8px;
     padding: 4px 10px;
-    background-color: #FFC0CB;
-    color: #000;
+    background-color: var(--color-badge-bg);
+    color: var(--color-text);
     font-size: 16px;
     font-weight: bold;
 }
@@ -54,7 +61,7 @@ ul {
 
 .ban-quyen {
     margin: 10px 0 0;
-    color: #0000EE;
+    color: var(--color-link);
     text-align: center;
     text-decoration: underline;
 }
