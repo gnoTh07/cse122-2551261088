@@ -15,6 +15,8 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 .
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── screenshots/ (15 ảnh giao diện demo)
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
@@ -52,10 +54,28 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 ├── ex10/
 │   ├── index.html
 │   └── css/style.css
-└── ex11/
+├── ex11/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (6 ảnh)
+├── ex12/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/script.js
+│   └── images/Nen.gif
+├── ex13/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/script.js
+│   └── images/ (00.gif–09.gif, haicham.gif)
+├── ex25/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (3 ảnh)
+└── ex26/
     ├── index.html
     ├── css/style.css
-    └── images/ (6 ảnh)
+    └── js/script.js
 ```
 
 ## Mô tả các bài tập
@@ -71,6 +91,10 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 - **`ex09/` – Hồ sơ cá nhân (CV)**: Bố cục thẻ CV 2 cột dùng `<aside>` cho thông tin cá nhân và thẻ kỹ năng dạng pill (`border-radius: 999px`).
 - **`ex10/` – Biểu mẫu liên hệ**: Form nhập liệu đầy đủ `<label>`, `<input>`, `<select>`, `<textarea>`, xác thực trường bắt buộc (`required`) và nút gửi/nhập lại.
 - **`ex11/` – Thư viện ảnh Việt Nam**: Bộ sưu tập 6 danh thắng dùng `<figure>` / `<figcaption>` kết hợp lưới CSS Grid responsive (3 → 2 → 1 cột).
+- **`ex12/` – Ứng dụng In lịch tờ theo Ngày – Tháng – Năm**: Tờ lịch bloc truyền thống, tính thứ trong tuần bằng `Intl.DateTimeFormat('vi-VN')`, lời chào theo buổi và xử lý form không tải lại trang (`preventDefault()`).
+- **`ex13/` – Đồng hồ số điện tử thời gian thực**: Đồng hồ LED 7 thanh dùng ảnh GIF `00.gif`–`09.gif` và `haicham.gif`, cập nhật mỗi giây với `setInterval` kèm lời chào theo giờ hệ thống.
+- **`ex25/` – Trang du lịch CSE.TLU Travel (Bootstrap 6)**: Thanh điều hướng `navbar lg:navbar-expand` với `<dialog class="drawer">`, khối Hero và lưới 3 thẻ điểm đến (`row g-7`, `md:col-4`).
+- **`ex26/` – Form đăng ký CLB Lập trình Web (Bootstrap 6)**: Biểu mẫu `.form-field`, `md:col-6`, radio/checkbox, xác thực `data-bs-validate` + `checkValidity()` và hiển thị thông báo `.alert.theme-success` bằng JavaScript.
 
 ## Kiến thức áp dụng
 
@@ -78,7 +102,8 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 - Khai báo `alt`, `width`, `height` cho thẻ `<img>` nhằm tối ưu khả năng tiếp cận và tránh giật bố cục (Layout Shift).
 - Mô hình hộp (`box-sizing: border-box`), bố cục `float`/`clear`, Flexbox và CSS Grid.
 - Bảng dữ liệu (`<table>`), biểu mẫu (`<form>`), liên kết neo (`#id`) và phần tử giả (`::first-letter`, `::after`).
-- Thiết kế responsive với `@media` và quản lý bảng màu bằng CSS Variables (`:root`).
+- Lập trình tương tác JavaScript (`Date`, `Intl.DateTimeFormat`, `setInterval`, DOM Events, `checkValidity()`).
+- Thiết kế responsive với `@media`, quản lý bảng màu bằng CSS Variables (`:root`) và thư viện **Bootstrap 6 (`6.0.0-alpha.2`)**.
 
 ## Cách chạy dự án
 
@@ -88,6 +113,17 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
    cd cse122-2551261088
    ```
 2. Mở trực tiếp tệp `index.html` trong thư mục bài tập mong muốn (ví dụ `ex01/index.html` … `ex11/index.html`) bằng trình duyệt web, **hoặc** dùng tiện ích **Live Server** trên VS Code để xem trực tiếp và tự động tải lại khi chỉnh sửa.
+
+## Ảnh chụp giao diện demo
+
+| Bài | Minh họa | Bài | Minh họa |
+| :---: | :---: | :---: | :---: |
+| **Ex08** | ![Ex08](docs/screenshots/ex08.png) | **Ex09** | ![Ex09](docs/screenshots/ex09.png) |
+| **Ex10** | ![Ex10](docs/screenshots/ex10.png) | **Ex11** | ![Ex11](docs/screenshots/ex11.png) |
+| **Ex12** | ![Ex12](docs/screenshots/ex12.png) | **Ex13** | ![Ex13](docs/screenshots/ex13.png) |
+| **Ex25** | ![Ex25](docs/screenshots/ex25.png) | **Ex26** | ![Ex26](docs/screenshots/ex26.png) |
+
+*(Ảnh giao diện các bài `ex01`–`ex07` cũng được lưu đầy đủ trong thư mục `docs/screenshots/`.)*
 
 ## Quy ước commit
 
