@@ -5,7 +5,8 @@ body { margin: 0; min-height: 100vh; background: var(--color-bg); color: var(--c
 .thu-vien h1 { margin: 0 0 8px; }
 .mo-ta { margin: 0 0 24px; color: var(--color-muted); }
 .luoi-anh { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-figure { margin: 0; overflow: hidden; border-radius: 10px; background: var(--color-surface); text-align: left; }
+figure { margin: 0; overflow: hidden; border-radius: 10px; background: var(--color-surface); text-align: left; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+figure:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35); }
 figure img { display: block; width: 100%; height: 170px; object-fit: cover; }
 figcaption { padding: 12px 14px; }
 .site-footer { padding: 0 16px 24px; text-align: center; font-size: 13px; color: var(--color-muted); }
