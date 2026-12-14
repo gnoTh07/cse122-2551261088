@@ -1,0 +1,117 @@
+:root {
+    --color-bg: #111827;
+    --color-card: #1f2937;
+    --color-clock-bg: #000000;
+    --color-accent: #ef4444;
+    --color-text: #f9fafb;
+    --color-muted: #9ca3af;
+    --color-border: #374151;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    place-items: center;
+    align-content: center;
+    gap: 16px;
+}
+
+main {
+    width: 480px;
+    max-width: 100%;
+}
+
+.clock-card {
+    width: 100%;
+    padding: 28px 24px;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.clock-header h1 {
+    margin: 0 0 20px;
+    font-size: 22px;
+    color: var(--color-text);
+    letter-spacing: 0.5px;
+}
+
+.clock-display {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 18px 20px;
+    background: var(--color-clock-bg);
+    border: 2px solid var(--color-border);
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+.clock-display img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+
+.clock-display img.colon {
+    transition: opacity 0.2s ease;
+}
+
+.clock-display img.colon.is-dim {
+    opacity: 0.25;
+}
+
+.greeting {
+    margin: 18px 0 6px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-accent);
+}
+
+.date-text {
+    margin: 0;
+    font-size: 14px;
+    color: var(--color-muted);
+}
+
+.site-footer {
+    text-align: center;
+    font-size: 13px;
+    color: var(--color-muted);
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+@media (max-width: 480px) {
+    .clock-card {
+        padding: 20px 14px;
+    }
+
+    .clock-display {
+        padding: 12px 10px;
+        gap: 2px;
+    }
+
+    .clock-display img {
+        width: 32px;
+    }
+
+    .clock-display img.colon {
+        width: 16px;
+    }
+}
