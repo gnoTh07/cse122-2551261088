@@ -23,7 +23,7 @@ const kyQuanList = [
         moTa: "Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.",
         anh: "images/3-thac-ban-gioc.jpg",
         alt: "Dòng thác Bản Giốc đổ trắng xóa giữa núi rừng Cao Bằng",
-        width: 422,
+        width: 402,
         height: 215
     },
     {
@@ -33,7 +33,7 @@ const kyQuanList = [
         anh: "images/4-fansipan.jpg",
         alt: "Biển mây trên đỉnh núi Fansipan thuộc tỉnh Lào Cai",
         width: 400,
-        height: 214
+        height: 180
     },
     {
         id: 5,
@@ -41,8 +41,8 @@ const kyQuanList = [
         moTa: "Vựa lúa, miệt vườn sông nước trù phú miền Nam.",
         anh: "images/5-mekong.jpg",
         alt: "Chợ nổi và cảnh sinh hoạt sông nước ở Đồng bằng sông Cửu Long",
-        width: 404,
-        height: 214
+        width: 394,
+        height: 180
     },
     {
         id: 6,
@@ -50,8 +50,8 @@ const kyQuanList = [
         moTa: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.",
         anh: "images/6-phong-nha.jpg",
         alt: "Hệ thống thạch nhũ kỳ vĩ bên trong Động Phong Nha",
-        width: 422,
-        height: 214
+        width: 402,
+        height: 180
     }
 ];
 
