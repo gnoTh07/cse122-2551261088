@@ -1,0 +1,115 @@
+:root {
+    --color-primary: #2E7D32;
+    --color-primary-dark: #1b5e20;
+    --color-accent: #FFEB3B;
+    --color-bg: #f5f7f5;
+    --color-surface: #ffffff;
+    --color-border: #e0e6df;
+    --color-text: #333333;
+    --color-muted: #5f6c61;
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-card-hover: 0 8px 20px rgba(46, 125, 50, 0.16);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.page-wrapper {
+    width: 1020px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-card);
+}
+
+.page-wrapper > header {
+    background-color: var(--color-primary);
+    color: var(--color-accent);
+    text-align: center;
+    padding: 18px;
+}
+
+.page-wrapper > header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.dan-nhap {
+    margin: 0;
+    padding: 14px 24px;
+    color: var(--color-primary-dark);
+    font-style: italic;
+    font-size: 14.5px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.luoi-ky-quan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
+
+.the {
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-card);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.the:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.the img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.the-noi-dung {
+    padding: 12px 14px 14px;
+}
+
+.the h2 {
+    margin: 0 0 6px;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--color-primary-dark);
+}
+
+.the p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--color-text);
+    line-height: 1.45;
+}
+
+.site-footer {
+    padding: 16px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--color-muted);
+}
+
+.site-footer p {
+    margin: 0;
+}
