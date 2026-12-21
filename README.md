@@ -16,7 +16,7 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 ├── .gitignore
 ├── README.md
 ├── docs/
-│   └── screenshots/ (16 ảnh giao diện demo)
+│   └── screenshots/ (20 ảnh giao diện demo)
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
@@ -73,14 +73,30 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 │   ├── css/style.css
 │   ├── js/script.js
 │   └── images/ (6 ảnh)
+├── ex15/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
+├── ex16/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
+├── ex17/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
 ├── ex25/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/ (3 ảnh)
-└── ex26/
+├── ex26/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
+└── ex27/
     ├── index.html
     ├── css/style.css
-    └── js/script.js
+    └── images/ (3 ảnh)
 ```
 
 ## Mô tả các bài tập
@@ -99,8 +115,12 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 - **`ex12/` – Ứng dụng In lịch tờ theo Ngày – Tháng – Năm**: Tờ lịch bloc truyền thống, tính thứ trong tuần bằng `Intl.DateTimeFormat('vi-VN')`, lời chào theo buổi và xử lý form không tải lại trang (`preventDefault()`).
 - **`ex13/` – Đồng hồ số điện tử thời gian thực**: Đồng hồ LED 7 thanh dùng ảnh GIF `00.gif`–`09.gif` và `haicham.gif`, cập nhật mỗi giây với `setInterval` kèm lời chào theo giờ hệ thống.
 - **`ex14/` – Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"**: Kết xuất tự động 6 thẻ kỳ quan từ mảng dữ liệu đối tượng JavaScript vào lưới CSS Grid 3 cột responsive, dải tiêu đề xanh lá – chữ vàng và viền nhấn dưới chân ảnh.
+- **`ex15/` – Ứng dụng Máy tính bỏ túi đơn giản (Calculator)**: Bàn phím lưới 4 cột × 5 hàng (nút `0` kéo dài 2 cột), màn hình 2 dòng monospace nền xanh rêu tối và bộ phân tích – tính biểu thức toán học an toàn bằng JavaScript.
+- **`ex16/` – Ứng dụng Quản lý danh sách việc cần làm (To-do List)**: Thêm công việc mới qua `<form>`, đánh dấu hoàn thành (`.done`), xoá công việc và tự động cập nhật bộ đếm số việc chưa hoàn thành.
+- **`ex17/` – Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)**: Biểu mẫu đăng ký 4 trường (Họ tên, Email, Mật khẩu, Xác nhận mật khẩu) kiểm tra theo thời gian thực (`input` & `submit`) với phản hồi trực quan viền xanh/đỏ.
 - **`ex25/` – Trang du lịch CSE.TLU Travel (Bootstrap 6)**: Thanh điều hướng `navbar lg:navbar-expand` với `<dialog class="drawer">`, khối Hero và lưới 3 thẻ điểm đến (`row g-7`, `md:col-4`).
 - **`ex26/` – Form đăng ký CLB Lập trình Web (Bootstrap 6)**: Biểu mẫu `.form-field`, `md:col-6`, radio/checkbox, xác thực `data-bs-validate` + `checkValidity()` và hiển thị thông báo `.alert.theme-success` bằng JavaScript.
+- **`ex27/` – Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)**: Lưới 3 thẻ địa danh (`sm:col-6 lg:col-4`), Accordion `<details name="ac">` và hộp thoại `<dialog class="dialog" id="md">` cập nhật nội dung động qua sự kiện `show.bs.dialog`.
 
 ## Kiến thức áp dụng
 
@@ -127,8 +147,10 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 | **Ex08** | ![Ex08](docs/screenshots/ex08.png) | **Ex09** | ![Ex09](docs/screenshots/ex09.png) |
 | **Ex10** | ![Ex10](docs/screenshots/ex10.png) | **Ex11** | ![Ex11](docs/screenshots/ex11.png) |
 | **Ex12** | ![Ex12](docs/screenshots/ex12.png) | **Ex13** | ![Ex13](docs/screenshots/ex13.png) |
-| **Ex14** | ![Ex14](docs/screenshots/ex14.png) | **Ex25** | ![Ex25](docs/screenshots/ex25.png) |
-| **Ex26** | ![Ex26](docs/screenshots/ex26.png) | | |
+| **Ex14** | ![Ex14](docs/screenshots/ex14.png) | **Ex15** | ![Ex15](docs/screenshots/ex15.png) |
+| **Ex16** | ![Ex16](docs/screenshots/ex16.png) | **Ex17** | ![Ex17](docs/screenshots/ex17.png) |
+| **Ex25** | ![Ex25](docs/screenshots/ex25.png) | **Ex26** | ![Ex26](docs/screenshots/ex26.png) |
+| **Ex27** | ![Ex27](docs/screenshots/ex27.png) | | |
 
 *(Ảnh giao diện các bài `ex01`–`ex07` cũng được lưu đầy đủ trong thư mục `docs/screenshots/`.)*
 
