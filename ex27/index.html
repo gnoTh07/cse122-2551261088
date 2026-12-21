@@ -95,12 +95,65 @@
                 </article>
             </div>
         </section>
+
+        <section class="mt-7" aria-label="Câu hỏi thường gặp">
+            <div class="accordion theme-primary shadow-sm" id="ac">
+                <details class="accordion-item" name="ac" open>
+                    <summary class="accordion-header">
+                        Kinh nghiệm du lịch
+                        <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 6l4 4 4-4"></path>
+                        </svg>
+                    </summary>
+                    <div class="accordion-body">
+                        Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+                    </div>
+                </details>
+
+                <details class="accordion-item" name="ac">
+                    <summary class="accordion-header">
+                        Chi phí dự kiến
+                        <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 6l4 4 4-4"></path>
+                        </svg>
+                    </summary>
+                    <div class="accordion-body">
+                        Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+                    </div>
+                </details>
+            </div>
+        </section>
     </main>
+
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+        <div class="dialog-header">
+            <h5 class="dialog-title" id="mdTitle">Thông tin địa danh</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
+        </div>
+        <div class="dialog-body" id="mdBody"></div>
+        <div class="dialog-footer">
+            <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
+        </div>
+    </dialog>
 
     <footer class="site-footer text-center py-5 fg-3">
         <p class="mb-0">Bài tập Ex27 – CSE122 (Bootstrap 6)</p>
     </footer>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module">
+        const dialogEl = document.getElementById("md");
+        const titleEl = document.getElementById("mdTitle");
+        const bodyEl = document.getElementById("mdBody");
+
+        dialogEl.addEventListener("show.bs.dialog", (event) => {
+            const triggerBtn = event.relatedTarget;
+            if (!triggerBtn) {
+                return;
+            }
+            titleEl.textContent = triggerBtn.dataset.title || "Thông tin chi tiết";
+            bodyEl.textContent = triggerBtn.dataset.info || "";
+        });
+    </script>
 </body>
 </html>
