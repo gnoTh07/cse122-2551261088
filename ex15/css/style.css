@@ -155,3 +155,40 @@ body {
     color: var(--color-page-muted);
     text-align: center;
 }
+
+.btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px 12px;
+        gap: 14px;
+    }
+
+    .page-header h1 {
+        font-size: 1.3rem;
+    }
+
+    .may-tinh {
+        padding: 16px;
+    }
+
+    .ket-qua {
+        font-size: 28px;
+    }
+
+    .btn {
+        padding: 14px 6px;
+        font-size: 1.05rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-page-text: #f1f5f9;
+        --color-page-muted: #94a3b8;
+    }
+}
