@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy tính bỏ túi đơn giản – Bài 15</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Máy tính bỏ túi</h1>
+        <p>Ứng dụng tính toán biểu thức bằng JavaScript</p>
+    </header>
+
+    <main>
+        <div class="may-tinh" role="application" aria-label="Máy tính bỏ túi đơn giản">
+            <div class="man-hinh" aria-live="polite">
+                <div class="phep-tinh" id="expression"></div>
+                <div class="ket-qua" id="result">0</div>
+            </div>
+
+            <div class="ban-phim">
+                <button type="button" class="btn btn-clear" data-action="clear" aria-label="Xóa sạch">C</button>
+                <button type="button" class="btn btn-op" data-action="paren" aria-label="Dấu ngoặc">( )</button>
+                <button type="button" class="btn btn-op" data-value="%" aria-label="Phần trăm">%</button>
+                <button type="button" class="btn btn-op" data-value="÷" aria-label="Chia">÷</button>
+
+                <button type="button" class="btn btn-num" data-value="7">7</button>
+                <button type="button" class="btn btn-num" data-value="8">8</button>
+                <button type="button" class="btn btn-num" data-value="9">9</button>
+                <button type="button" class="btn btn-op" data-value="×" aria-label="Nhân">×</button>
+
+                <button type="button" class="btn btn-num" data-value="4">4</button>
+                <button type="button" class="btn btn-num" data-value="5">5</button>
+                <button type="button" class="btn btn-num" data-value="6">6</button>
+                <button type="button" class="btn btn-op" data-value="−" aria-label="Trừ">−</button>
+
+                <button type="button" class="btn btn-num" data-value="1">1</button>
+                <button type="button" class="btn btn-num" data-value="2">2</button>
+                <button type="button" class="btn btn-num" data-value="3">3</button>
+                <button type="button" class="btn btn-op" data-value="+" aria-label="Cộng">+</button>
+
+                <button type="button" class="btn btn-num btn-zero" data-value="0">0</button>
+                <button type="button" class="btn btn-num" data-value="." aria-label="Dấu thập phân">.</button>
+                <button type="button" class="btn btn-equal" data-action="calculate" aria-label="Bằng">=</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <p>Bài tập Ex15 – CSE122</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
