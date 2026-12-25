@@ -16,7 +16,7 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 ├── .gitignore
 ├── README.md
 ├── docs/
-│   └── screenshots/ (20 ảnh giao diện demo)
+│   └── screenshots/ (21 ảnh giao diện demo)
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
@@ -85,6 +85,10 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 │   ├── index.html
 │   ├── css/style.css
 │   └── js/script.js
+├── ex18/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/Diendien.jpg
 ├── ex25/
 │   ├── index.html
 │   ├── css/style.css
@@ -118,6 +122,7 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 - **`ex15/` – Ứng dụng Máy tính bỏ túi đơn giản (Calculator)**: Bàn phím lưới 4 cột × 5 hàng (nút `0` kéo dài 2 cột), màn hình 2 dòng monospace nền xanh rêu tối và bộ phân tích – tính biểu thức toán học an toàn bằng JavaScript.
 - **`ex16/` – Ứng dụng Quản lý danh sách việc cần làm (To-do List)**: Thêm công việc mới qua `<form>`, đánh dấu hoàn thành (`.done`), xoá công việc và tự động cập nhật bộ đếm số việc chưa hoàn thành.
 - **`ex17/` – Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)**: Biểu mẫu đăng ký 4 trường (Họ tên, Email, Mật khẩu, Xác nhận mật khẩu) kiểm tra theo thời gian thực (`input` & `submit`) với phản hồi trực quan viền xanh/đỏ.
+- **`ex18/` – Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột**: Bố cục bài báo 2 cột (`2fr 1fr`), chữ cái đầu rơi chỉ ở đoạn văn đầu tiên (`p:first-of-type::first-letter`) và hộp `<aside>` chia 7 đặc sản miền Nam thành 2 cột (`columns: 2`).
 - **`ex25/` – Trang du lịch CSE.TLU Travel (Bootstrap 6)**: Thanh điều hướng `navbar lg:navbar-expand` với `<dialog class="drawer">`, khối Hero và lưới 3 thẻ điểm đến (`row g-7`, `md:col-4`).
 - **`ex26/` – Form đăng ký CLB Lập trình Web (Bootstrap 6)**: Biểu mẫu `.form-field`, `md:col-6`, radio/checkbox, xác thực `data-bs-validate` + `checkValidity()` và hiển thị thông báo `.alert.theme-success` bằng JavaScript.
 - **`ex27/` – Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)**: Lưới 3 thẻ địa danh (`sm:col-6 lg:col-4`), Accordion `<details name="ac">` và hộp thoại `<dialog class="dialog" id="md">` cập nhật nội dung động qua sự kiện `show.bs.dialog`.
@@ -149,8 +154,8 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 | **Ex12** | ![Ex12](docs/screenshots/ex12.png) | **Ex13** | ![Ex13](docs/screenshots/ex13.png) |
 | **Ex14** | ![Ex14](docs/screenshots/ex14.png) | **Ex15** | ![Ex15](docs/screenshots/ex15.png) |
 | **Ex16** | ![Ex16](docs/screenshots/ex16.png) | **Ex17** | ![Ex17](docs/screenshots/ex17.png) |
-| **Ex25** | ![Ex25](docs/screenshots/ex25.png) | **Ex26** | ![Ex26](docs/screenshots/ex26.png) |
-| **Ex27** | ![Ex27](docs/screenshots/ex27.png) | | |
+| **Ex18** | ![Ex18](docs/screenshots/ex18.png) | **Ex25** | ![Ex25](docs/screenshots/ex25.png) |
+| **Ex26** | ![Ex26](docs/screenshots/ex26.png) | **Ex27** | ![Ex27](docs/screenshots/ex27.png) |
 
 *(Ảnh giao diện các bài `ex01`–`ex07` cũng được lưu đầy đủ trong thư mục `docs/screenshots/`.)*
 
