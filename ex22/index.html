@@ -7,12 +7,36 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main>
-        <!-- Nội dung bài tập -->
-    </main>
+    <div class="container">
+        <header class="thanh-dau">
+            <h1>Chế độ Tối / Sáng</h1>
+            <button type="button" class="cong-gat" id="toggle-theme" role="switch" aria-checked="false" aria-label="Bật chế độ tối"></button>
+        </header>
 
-    <footer class="site-footer">
-        <p>Bài tập Ex22 – CSE122</p>
-    </footer>
+        <main class="card-list">
+            <section class="card">
+                <h2>Biến CSS (CSS Variables)</h2>
+                <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+            </section>
+
+            <section class="card">
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+            </section>
+
+            <section class="card">
+                <h2>Chuyển màu mượt</h2>
+                <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+            </section>
+
+            <p id="trang-thai" class="status" aria-live="polite">Đây là giao diện ở chế độ SÁNG (đang bật).</p>
+        </main>
+
+        <footer class="site-footer">
+            <p>Bài tập Ex22 – CSE122</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
