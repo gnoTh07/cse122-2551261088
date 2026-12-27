@@ -16,7 +16,7 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 ├── .gitignore
 ├── README.md
 ├── docs/
-│   └── screenshots/ (21 ảnh giao diện demo)
+│   └── screenshots/ (27 ảnh giao diện demo)
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
@@ -89,6 +89,29 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/Diendien.jpg
+├── ex19/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/muine.jpg
+├── ex20/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/hoahong.gif
+├── ex21/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (4 ảnh)
+├── ex22/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
+├── ex23/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (6 ảnh)
+├── ex24/
+│   ├── index.html
+│   └── css/style.css
 ├── ex25/
 │   ├── index.html
 │   ├── css/style.css
@@ -123,6 +146,12 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 - **`ex16/` – Ứng dụng Quản lý danh sách việc cần làm (To-do List)**: Thêm công việc mới qua `<form>`, đánh dấu hoàn thành (`.done`), xoá công việc và tự động cập nhật bộ đếm số việc chưa hoàn thành.
 - **`ex17/` – Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)**: Biểu mẫu đăng ký 4 trường (Họ tên, Email, Mật khẩu, Xác nhận mật khẩu) kiểm tra theo thời gian thực (`input` & `submit`) với phản hồi trực quan viền xanh/đỏ.
 - **`ex18/` – Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột**: Bố cục bài báo 2 cột (`2fr 1fr`), chữ cái đầu rơi chỉ ở đoạn văn đầu tiên (`p:first-of-type::first-letter`) và hộp `<aside>` chia 7 đặc sản miền Nam thành 2 cột (`columns: 2`).
+- **`ex19/` – Trang địa danh "Mũi Né – Huyền bí và quyến rũ"**: Bố cục 2 cột ảnh trái – chữ phải (`300px 1fr`), tiêu đề vàng đồng đổ bóng kép (`text-shadow`), khung viền nét đứt cam (`2px dashed #E07B00`) và tô nổi bật từ khóa địa danh.
+- **`ex20/` – Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter**: Trình thử nghiệm 13 hiệu ứng ảnh (`filter`, `transform`, `<svg><filter id="song">`) với chữ ánh kim `background-clip: text` và chuyển đổi mượt bằng CSS thuần (`:has()`).
+- **`ex21/` – Bố cục cổng thông tin 4 vùng với CSS Grid Areas**: Phân vùng giao diện `banner`, `menu`, `main`, `qc` bằng `grid-template-areas` kèm media query gộp về 1 cột trên thiết bị di động.
+- **`ex22/` – Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS**: Quản lý bảng màu bằng biến CSS trong `:root` và `body.toi`, kết hợp nút gạt (Toggle Switch) bằng JavaScript và hiệu ứng chuyển màu mượt `transition`.
+- **`ex23/` – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom**: Lưới 6 ảnh danh thắng 3 cột responsive, phóng to mượt khi rê chuột (`transform: scale(1.12)`) trong khung `overflow: hidden` và lớp phủ gradient chú thích đáy ảnh.
+- **`ex24/` – Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)**: Lưới 3 cột (`repeat(3, 1fr)`) bằng CSS thuần, thẻ cao bằng nhau nhờ Flexbox dọc và làm nổi bật gói Pro ở giữa với viền chàm `#4f46e5` cùng `translateY(-10px)`.
 - **`ex25/` – Trang du lịch CSE.TLU Travel (Bootstrap 6)**: Thanh điều hướng `navbar lg:navbar-expand` với `<dialog class="drawer">`, khối Hero và lưới 3 thẻ điểm đến (`row g-7`, `md:col-4`).
 - **`ex26/` – Form đăng ký CLB Lập trình Web (Bootstrap 6)**: Biểu mẫu `.form-field`, `md:col-6`, radio/checkbox, xác thực `data-bs-validate` + `checkValidity()` và hiển thị thông báo `.alert.theme-success` bằng JavaScript.
 - **`ex27/` – Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)**: Lưới 3 thẻ địa danh (`sm:col-6 lg:col-4`), Accordion `<details name="ac">` và hộp thoại `<dialog class="dialog" id="md">` cập nhật nội dung động qua sự kiện `show.bs.dialog`.
@@ -154,7 +183,10 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 | **Ex12** | ![Ex12](docs/screenshots/ex12.png) | **Ex13** | ![Ex13](docs/screenshots/ex13.png) |
 | **Ex14** | ![Ex14](docs/screenshots/ex14.png) | **Ex15** | ![Ex15](docs/screenshots/ex15.png) |
 | **Ex16** | ![Ex16](docs/screenshots/ex16.png) | **Ex17** | ![Ex17](docs/screenshots/ex17.png) |
-| **Ex18** | ![Ex18](docs/screenshots/ex18.png) | **Ex25** | ![Ex25](docs/screenshots/ex25.png) |
+| **Ex18** | ![Ex18](docs/screenshots/ex18.png) | **Ex19** | ![Ex19](docs/screenshots/ex19.png) |
+| **Ex20** | ![Ex20](docs/screenshots/ex20.png) | **Ex21** | ![Ex21](docs/screenshots/ex21.png) |
+| **Ex22** | ![Ex22](docs/screenshots/ex22.png) | **Ex23** | ![Ex23](docs/screenshots/ex23.png) |
+| **Ex24** | ![Ex24](docs/screenshots/ex24.png) | **Ex25** | ![Ex25](docs/screenshots/ex25.png) |
 | **Ex26** | ![Ex26](docs/screenshots/ex26.png) | **Ex27** | ![Ex27](docs/screenshots/ex27.png) |
 
 *(Ảnh giao diện các bài `ex01`–`ex07` cũng được lưu đầy đủ trong thư mục `docs/screenshots/`.)*
