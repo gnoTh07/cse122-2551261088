@@ -83,3 +83,31 @@ body {
 .site-footer p {
     margin: 0;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .place-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .place-header h1 {
+        font-size: 24px;
+    }
+
+    .content-box {
+        padding: 14px 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-bg: #111827;
+        --color-card-bg: #1f2937;
+        --color-text: #f3f4f6;
+        --color-muted: #9ca3af;
+    }
+}
