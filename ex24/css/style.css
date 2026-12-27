@@ -175,3 +175,43 @@ main {
 .site-footer p {
     margin: 0;
 }
+
+@media (max-width: 768px) {
+    .pricing {
+        grid-template-columns: minmax(0, 1fr);
+        padding-top: 0;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+
+    .pricing-header h1 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .plan {
+        padding: 20px 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-bg-start: #0f172a;
+        --color-bg-end: #1e1b4b;
+        --color-card: #1e293b;
+        --color-border: #334155;
+        --color-text: #f8fafc;
+        --color-muted: #94a3b8;
+        --color-btn-bg: #334155;
+        --color-btn-hover: #475569;
+        --color-btn-text: #f8fafc;
+    }
+}
