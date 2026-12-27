@@ -197,3 +197,22 @@ body {
 .site-footer p {
     margin: 0;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .khung-anh {
+        padding: 16px 18px;
+    }
+
+    .gold-text {
+        font-size: 20px;
+    }
+
+    .nut span {
+        padding: 6px 11px;
+        font-size: 12px;
+    }
+}
