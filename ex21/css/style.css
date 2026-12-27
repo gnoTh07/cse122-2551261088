@@ -169,3 +169,46 @@ body {
     height: auto;
     border-radius: 4px;
 }
+
+@media (max-width: 700px) {
+    .portal {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner h1 {
+        font-size: 17px;
+    }
+
+    .menu {
+        padding: 8px;
+    }
+
+    .menu ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .menu a {
+        padding: 6px 10px;
+        border-bottom: 0;
+        border-radius: 4px;
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .content {
+        padding: 16px;
+    }
+
+    .qc {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
