@@ -141,3 +141,17 @@ body.toi .cong-gat::after {
 .site-footer p {
     margin: 0;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 21px;
+    }
+
+    .card {
+        padding: 14px 16px;
+    }
+}
