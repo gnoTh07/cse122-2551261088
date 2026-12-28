@@ -47,3 +47,22 @@ button:focus-visible {
 .site-footer {
     font-size: 0.875rem;
 }
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar .nav-link {
+        width: auto;
+    }
+
+    main.col {
+        padding: 1.25rem;
+    }
+}
