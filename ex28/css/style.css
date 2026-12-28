@@ -1,8 +1,27 @@
+:root {
+    --container-max-width: 900px;
+    --carousel-height: 360px;
+    --focus-ring: #0d6efd;
+}
+
 * {
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    font-family: system-ui, sans-serif;
+.container {
+    max-width: var(--container-max-width);
+}
+
+#trinh .carousel-item img {
+    height: var(--carousel-height);
+    object-fit: cover;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+.site-footer {
+    font-size: 0.875rem;
 }
