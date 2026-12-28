@@ -16,7 +16,7 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 ├── .gitignore
 ├── README.md
 ├── docs/
-│   └── screenshots/ (27 ảnh giao diện demo)
+│   └── screenshots/ (30 ảnh giao diện demo)
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
@@ -120,10 +120,20 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 │   ├── index.html
 │   ├── css/style.css
 │   └── js/script.js
-└── ex27/
+├── ex27/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (3 ảnh)
+├── ex28/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (3 ảnh)
+├── ex29/
+│   ├── index.html
+│   └── css/style.css
+└── ex30/
     ├── index.html
-    ├── css/style.css
-    └── images/ (3 ảnh)
+    └── css/style.css
 ```
 
 ## Mô tả các bài tập
@@ -155,6 +165,9 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 - **`ex25/` – Trang du lịch CSE.TLU Travel (Bootstrap 6)**: Thanh điều hướng `navbar lg:navbar-expand` với `<dialog class="drawer">`, khối Hero và lưới 3 thẻ điểm đến (`row g-7`, `md:col-4`).
 - **`ex26/` – Form đăng ký CLB Lập trình Web (Bootstrap 6)**: Biểu mẫu `.form-field`, `md:col-6`, radio/checkbox, xác thực `data-bs-validate` + `checkValidity()` và hiển thị thông báo `.alert.theme-success` bằng JavaScript.
 - **`ex27/` – Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)**: Lưới 3 thẻ địa danh (`sm:col-6 lg:col-4`), Accordion `<details name="ac">` và hộp thoại `<dialog class="dialog" id="md">` cập nhật nội dung động qua sự kiện `show.bs.dialog`.
+- **`ex28/` – Trình chiếu ảnh Carousel & Tabs (Bootstrap 6)**: Bộ trình chiếu ảnh `#trinh.carousel.carousel-overlay.slide` kèm hộp chú thích nền mờ, nút điều khiển & chỉ mục phủ trên ảnh kết hợp `nav-pills` / `tab-content` 3 tab thông tin.
+- **`ex29/` – Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)**: Bảng `.table-responsive` với đầu bảng `<thead data-bs-theme="dark">`, huy hiệu `.badge.theme-*` và thanh phân trang `.pagination` tương tác chuyển trang bằng JS module.
+- **`ex30/` – Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)**: Bố cục toàn màn hình với thanh bên `.sidebar.bg-inverse` cố định `230px`, hàng 4 thẻ chỉ số KPI kèm thanh `.progress` 6px và danh sách tiến độ theo chương `.list-group-flush`.
 
 ## Kiến thức áp dụng
 
@@ -188,6 +201,8 @@ Kho lưu trữ các bài tập thực hành thiết kế web cơ bản (HTML5 & 
 | **Ex22** | ![Ex22](docs/screenshots/ex22.png) | **Ex23** | ![Ex23](docs/screenshots/ex23.png) |
 | **Ex24** | ![Ex24](docs/screenshots/ex24.png) | **Ex25** | ![Ex25](docs/screenshots/ex25.png) |
 | **Ex26** | ![Ex26](docs/screenshots/ex26.png) | **Ex27** | ![Ex27](docs/screenshots/ex27.png) |
+| **Ex28** | ![Ex28](docs/screenshots/ex28.png) | **Ex29** | ![Ex29](docs/screenshots/ex29.png) |
+| **Ex30** | ![Ex30](docs/screenshots/ex30.png) | | |
 
 *(Ảnh giao diện các bài `ex01`–`ex07` cũng được lưu đầy đủ trong thư mục `docs/screenshots/`.)*
 
